@@ -1508,3 +1508,6 @@ ul {
 @media (max-width: 600px) {
   .plan-card--wagamama .plan-card__badge { top: 12px; right: 10px; padding: 6px 12px; font-size: 0.68rem; letter-spacing: 0.02em; }
 }
+/* 料金の節の整理 */
+.pricing__lead { font-family: var(--font-serif); font-size: 1.05rem; color: var(--text-dark); margin-bottom: 20px; }
+.pricing__others { margin: -24px 0 0; font-size: 0.8rem; }
